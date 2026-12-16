@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://542main.com/sitemap.xml
