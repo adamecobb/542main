@@ -31,7 +31,7 @@ Add a business name to the address and the visitor opens the site with that name
 
 | To change | Edit |
 |---|---|
-| Price | `PRICE` at the top of `site.js`, then search `index.html` for `2,895,000` and `2895000`, plus the per-square-foot figures. Replace `img/share.jpg` only if it shows the price (it does not now). |
+| Price | `PRICE` at the top of `site.js`, then search `index.html` for `2,659,000` and `2659000`, plus the per-square-foot figures. Update the offering memorandum PDF too. Replace `img/share.jpg` only if it shows the price (it does not now). |
 | Operating expenses | `COSTS` at the top of `site.js`, and the expense table in `index.html` |
 | Offering memorandum | Replace `files/542-main-offering-memorandum.pdf`, keeping the name |
 | Photos | Replace the file in `img/`, keeping the name |

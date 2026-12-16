@@ -3,7 +3,7 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
 /* ---------- Edit these if the listing changes ---------- */
-const PRICE = 2895000, SQFT = 7560;
+const PRICE = 2659000, SQFT = 7560;
 const COSTS = { "Property tax": 15074.14, "Insurance": 24000, "Utilities": 6000 + 3360 + 2460 };
 const EXPENSES = Object.values(COSTS).reduce((a, b) => a + b, 0);
 
